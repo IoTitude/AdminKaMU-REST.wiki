@@ -14,7 +14,12 @@ The context root is as follows: http://localhost:8080/adminkamu
 ###Changing the profile (POST)
 http://localhost:8080/adminkamu/webresources/controller/changeProfile
 
-Change what the KaMU meter will be meassuring
+Change what a single KaMU meter will be meassuring
+
+###Changing the profile (POST)
+http://localhost:8080/adminkamu/webresources/controller/sendProfileAll
+
+Change what all KaMU meters will be meassuring
 
 ###Updating the device (POST)
 http://localhost:8080/adminkamu/webresources/controller/updateDevice
