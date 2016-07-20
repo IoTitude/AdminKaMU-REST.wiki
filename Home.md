@@ -11,6 +11,17 @@ The API is used to change the functionality of the KaMU meters, a finished produ
 
 The context root is as follows: http://localhost:8080/adminkamu
 
-#####Changing the profile (POST): http://localhost:8080/adminkamu/webresources/controller/changeProfile
-#####Updating the device (POST): http://localhost:8080/adminkamu/webresources/controller/updateDevice
-#####Restart the device (POST): http://localhost:8080/adminkamu/webresources/controller/restartDevice
+###Changing the profile (POST)
+http://localhost:8080/adminkamu/webresources/controller/changeProfile
+
+Change what the KaMU meter will be meassuring
+
+###Updating the device (POST)
+http://localhost:8080/adminkamu/webresources/controller/updateDevice
+
+Update a KaMU meters version
+
+###Restart the device (POST)
+http://localhost:8080/adminkamu/webresources/controller/restartDevice
+
+Restart the KaMU meter
